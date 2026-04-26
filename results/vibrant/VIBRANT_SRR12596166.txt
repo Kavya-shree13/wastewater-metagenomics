@@ -1,0 +1,4 @@
+k141_63 flag=1 multi=8.0000 len=4824
+k141_92 flag=1 multi=6.0000 len=1891
+k141_158 flag=1 multi=4.0000 len=1320
+k141_76 flag=1 multi=5.0000 len=1136

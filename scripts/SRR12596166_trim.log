@@ -1,0 +1,8 @@
+TrimmomaticPE: Started with arguments:
+ -threads 4 SRR12596166_1.fastq.gz SRR12596166_2.fastq.gz ../trimmed/SRR12596166_R1_paired.fq.gz ../trimmed/SRR12596166_R1_unpaired.fq.gz ../trimmed/SRR12596166_R2_paired.fq.gz ../trimmed/SRR12596166_R2_unpaired.fq.gz ILLUMINACLIP:TruSeq3-PE.fa:2:30:10:2:True SLIDINGWINDOW:4:15 MINLEN:50
+ILLUMINACLIP: Using adapter file from Trimmomatic installation folder: /home/kavyashree/miniconda3/share/trimmomatic-0.40-0/adapters/TruSeq3-PE.fa
+Using PrefixPair: 'TACACTCTTTCCCTACACGACGCTCTTCCGATCT' and 'GTGACTGGAGTTCAGACGTGTGCTCTTCCGATCT'
+ILLUMINACLIP: Using 1 prefix pairs, 0 forward/reverse sequences, 0 forward only sequences, 0 reverse only sequences
+Quality encoding detected as phred33
+Input Read Pairs: 504599 Both Surviving: 444636 (88.12%) Forward Only Surviving: 26031 (5.16%) Reverse Only Surviving: 16489 (3.27%) Dropped: 17443 (3.46%)
+TrimmomaticPE: Completed successfully

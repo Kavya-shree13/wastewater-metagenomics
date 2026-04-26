@@ -1,0 +1,14 @@
+*.fastq
+*.fastq.gz
+*.fq
+*.fq.gz
+*.sra
+*.fa
+*.fasta
+*.bt2
+fasterq.tmp*/
+*.tmp
+intermediate_contigs/
+*.tar.gz
+*:Zone.Identifier
+.DS_Store

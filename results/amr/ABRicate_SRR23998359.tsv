@@ -1,0 +1,38 @@
+#FILE	SEQUENCE	START	END	STRAND	GENE	COVERAGE	COVERAGE_MAP	GAPS	%COVERAGE	%IDENTITY	DATABASE	ACCESSION	PRODUCT	RESISTANCE
+SRR23998359_host_removed	k141_101135	26	988	+	cfxA6	1-963/963	===============	0/0	100.00	99.69	ncbi	NG_064793.1	class A broad-spectrum beta-lactamase CfxA6	BETA-LACTAM
+SRR23998359_host_removed	k141_101307	82	873	-	aadA1	1-792/792	===============	0/0	100.00	100.00	ncbi	NG_047326.1	ANT(3'')-Ia family aminoglycoside nucleotidyltransferase AadA1	STREPTOMYCIN
+SRR23998359_host_removed	k141_101307	910	1737	-	blaOXA-2	1-828/828	===============	0/0	100.00	100.00	ncbi	NG_049496.1	oxacillin-hydrolyzing class D beta-lactamase OXA-2	BETA-LACTAM
+SRR23998359_host_removed	k141_104761	827	2290	-	msr(D)	1-1464/1464	===============	0/0	100.00	95.22	ncbi	NG_048006.1	ABC-F type ribosomal protection protein Msr(D)	MACROLIDE
+SRR23998359_host_removed	k141_104869	514	1398	-	mph(G)	1-885/885	===============	0/0	100.00	99.77	ncbi	NG_047998.1	Mph(G) family macrolide 2'-phosphotransferase	MACROLIDE
+SRR23998359_host_removed	k141_104869	1403	2626	-	mef(C)	1-1224/1224	===============	0/0	100.00	99.92	ncbi	NG_047979.1	macrolide efflux MFS transporter Mef(C)	MACROLIDE
+SRR23998359_host_removed	k141_105014	2147	2986	-	sul1	1-840/840	===============	0/0	100.00	100.00	ncbi	NG_048082.1	sulfonamide-resistant dihydropteroate synthase Sul1	SULFONAMIDE
+SRR23998359_host_removed	k141_21081	33	833	-	erm(F)	1-801/801	===============	0/0	100.00	99.75	ncbi	NG_047825.1	23S rRNA (adenine(2058)-N(6))-methyltransferase Erm(F)	MACROLIDE
+SRR23998359_host_removed	k141_24441	553	1719	-	tet(X)	1-1167/1167	===============	0/0	100.00	100.00	ncbi	NG_048305.1	tetracycline-inactivating monooxygenase Tet(X)	TETRACYCLINE
+SRR23998359_host_removed	k141_24441	2077	3303	+	ere(D)	1-1227/1227	===============	0/0	100.00	96.66	ncbi	NG_047771.1	EreD family erythromycin esterase	ERYTHROMYCIN
+SRR23998359_host_removed	k141_2649	3328	4122	+	blaOXA-504	1-795/795	===============	0/0	100.00	98.36	ncbi	NG_049782.1	class D beta-lactamase OXA-504	BETA-LACTAM
+SRR23998359_host_removed	k141_28306	1700	3175	+	msr(E)	1-1476/1476	===============	0/0	100.00	100.00	ncbi	NG_048007.1	ABC-F type ribosomal protection protein Msr(E)	MACROLIDE
+SRR23998359_host_removed	k141_28306	3231	4115	+	mph(E)	1-885/885	===============	0/0	100.00	100.00	ncbi	NG_064660.1	Mph(E) family macrolide 2'-phosphotransferase	MACROLIDE
+SRR23998359_host_removed	k141_28306	5142	6329	-	tet(39)	1-1188/1188	===============	0/0	100.00	100.00	ncbi	NG_048137.1	tetracycline efflux MFS transporter Tet(39)	TETRACYCLINE
+SRR23998359_host_removed	k141_29319	1345	2241	+	mph(B)	1-897/909	===============	0/0	98.68	83.72	ncbi	NG_047988.1	Mph(B) family macrolide 2'-phosphotransferase	MACROLIDE
+SRR23998359_host_removed	k141_33269	641	1870	-	mef(B)	1-1230/1230	===============	0/0	100.00	96.83	ncbi	NG_047978.1	macrolide efflux MFS transporter Mef(B)	MACROLIDE
+SRR23998359_host_removed	k141_33715	1133	2323	-	tet(C)	1-1191/1191	===============	0/0	100.00	100.00	ncbi	NG_048181.1	tetracycline efflux MFS transporter Tet(C)	TETRACYCLINE
+SRR23998359_host_removed	k141_37172	988	2127	+	blaMOX-2	1-1143/1149	========/======	5/23	98.35	92.37	ncbi	NG_049315.1	CMY-1/MOX family class C beta-lactamase MOX-2	CEPHALOSPORIN
+SRR23998359_host_removed	k141_4112	2179	2835	-	qnrS2	1-657/657	===============	0/0	100.00	100.00	ncbi	NG_050544.1	quinolone resistance pentapeptide repeat protein QnrS2	QUINOLONE
+SRR23998359_host_removed	k141_44446	1637	2464	+	aph(3'')-Ib	1-828/828	===============	0/0	100.00	99.88	ncbi	NG_056002.2	aminoglycoside O-phosphotransferase APH(3'')-Ib	STREPTOMYCIN
+SRR23998359_host_removed	k141_44446	2464	3300	+	aph(6)-Id	1-837/837	===============	0/0	100.00	100.00	ncbi	NG_047464.1	aminoglycoside O-phosphotransferase APH(6)-Id	STREPTOMYCIN
+SRR23998359_host_removed	k141_47442	64	927	+	aadS	1-864/864	===============	0/0	100.00	99.77	ncbi	NG_047380.1	aminoglycoside 6-adenylyltransferase AadS	STREPTOMYCIN
+SRR23998359_host_removed	k141_48422	43	1260	-	mef(A)	1-1218/1218	===============	0/0	100.00	96.22	ncbi	NG_047965.1	macrolide efflux MFS transporter Mef(A)	MACROLIDE
+SRR23998359_host_removed	k141_50499	22146	24071	-	tet(Q)	1-1926/1926	===============	0/0	100.00	99.84	ncbi	NG_048270.1	tetracycline resistance ribosomal protection protein Tet(Q)	TETRACYCLINE
+SRR23998359_host_removed	k141_52290	2	719	-	mph(G)	1-718/885	=============..	0/0	81.13	90.53	ncbi	NG_047998.1	Mph(G) family macrolide 2'-phosphotransferase	MACROLIDE
+SRR23998359_host_removed	k141_54519	185	1084	-	blaVEB-9	1-900/900	===============	0/0	100.00	100.00	ncbi	NG_050333.1	class A extended-spectrum beta-lactamase VEB-9	CEPHALOSPORIN
+SRR23998359_host_removed	k141_59277	110	910	+	blaOXA-10	1-801/801	===============	0/0	100.00	99.62	ncbi	NG_049393.1	oxacillin-hydrolyzing class D beta-lactamase OXA-10	CEPHALOSPORIN
+SRR23998359_host_removed	k141_62125	793	2009	+	tetA(P)	1-1217/1263	========/======	2/2	96.28	83.00	ncbi	NG_048316.1	tetracycline efflux MFS transporter TetA(P)	TETRACYCLINE
+SRR23998359_host_removed	k141_63535	1366	2247	+	bla-A	1-882/882	===============	0/0	100.00	100.00	ncbi	NG_047483.1	class A beta-lactamase	BETA-LACTAM
+SRR23998359_host_removed	k141_63707	2837	3349	-	lnu(AN2)	1-513/513	===============	0/0	100.00	100.00	ncbi	NG_047920.1	lincosamide nucleotidyltransferase Lnu(AN2)	LINCOSAMIDE
+SRR23998359_host_removed	k141_63707	3374	4579	-	mef(En2)	1-1206/1206	===============	0/0	100.00	99.83	ncbi	NG_047980.1	macrolide efflux MFS transporter Mef(En2)	MACROLIDE
+SRR23998359_host_removed	k141_64792	920	1885	+	cfxA3	1-966/966	===============	0/0	100.00	99.38	ncbi	NG_047641.1	class A extended-spectrum beta-lactamase CfxA3	BETA-LACTAM
+SRR23998359_host_removed	k141_66306	13	750	+	erm(B)	1-738/738	===============	0/0	100.00	99.73	ncbi	NG_047797.1	23S rRNA (adenine(2058)-N(6))-methyltransferase Erm(B)	MACROLIDE
+SRR23998359_host_removed	k141_69983	111	2014	+	tet(W)	1-1904/1920	===============	0/0	99.17	99.58	ncbi	NG_048297.1	tetracycline resistance ribosomal protection protein Tet(W)	TETRACYCLINE
+SRR23998359_host_removed	k141_73816	52	606	+	aac(6')-Ib4	1-555/555	===============	0/0	100.00	100.00	ncbi	NG_051844.1	aminoglycoside N-acetyltransferase AAC(6')-Ib4	GENTAMICIN
+SRR23998359_host_removed	k141_93356	88	582	-	dfrF	1-495/495	===============	0/0	100.00	100.00	ncbi	NG_047755.1	trimethoprim-resistant dihydrofolate reductase DfrF	TRIMETHOPRIM
+SRR23998359_host_removed	k141_99997	833	2752	+	tet(O)	1-1920/1920	===============	0/0	100.00	99.69	ncbi	NG_048264.1	tetracycline resistance ribosomal protection protein Tet(O)	TETRACYCLINE

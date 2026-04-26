@@ -1,0 +1,348 @@
+name	taxonomy_id	taxonomy_lvl	kraken_assigned_reads	added_reads	new_est_reads	fraction_total_reads
+Carjivirus communis	2955582	S	72185	0	72185	0.43206
+Carjivirus hominis	2955583	S	8870	0	8870	0.05309
+Endlipuvirus intestinihominis	2955861	S	2606	0	2606	0.01560
+Delmidovirus intestinihominis	2955740	S	638	0	638	0.00382
+Delmidovirus splanchnicus	2955741	S	337	0	337	0.00202
+Delmidovirus copri	2955739	S	235	0	235	0.00141
+Diorhovirus copri	2955761	S	315	0	315	0.00189
+Diorhovirus intestinalis	2955762	S	264	0	264	0.00158
+Dabirmavirus hominis	2955735	S	596	0	596	0.00357
+Drivevirus gastrointestinalis	2955765	S	96	0	96	0.00057
+Jahgtovirus intestinalis	2955996	S	652	0	652	0.00390
+Jahgtovirus gastrointestinalis	2955995	S	387	0	387	0.00232
+Jahgtovirus secundus	2955998	S	371	0	371	0.00222
+Jahgtovirus intestinihominis	2955997	S	230	0	230	0.00138
+Fohxhuevirus gastrointestinalis	2955907	S	1025	0	1025	0.00614
+Burzaovirus intestinihominis	2955562	S	4470	0	4470	0.02676
+Burzaovirus coli	2955560	S	2582	0	2582	0.01545
+Burzaovirus faecalis	2955561	S	1071	0	1071	0.00641
+Chuhaivirus simiae	2955701	S	33	0	33	0.00020
+Cacepaovirus simiae	2955563	S	13	0	13	0.00008
+Afonbuvirus coli	2955232	S	2308	0	2308	0.01381
+Afonbuvirus intestinihominis	2955234	S	1527	0	1527	0.00914
+Afonbuvirus faecalis	2955233	S	839	0	839	0.00502
+Blohavirus americanus	2955510	S	2615	0	2615	0.01565
+Blohavirus faecalis	2955511	S	1743	0	1743	0.01043
+Buchavirus intestinalis	2955553	S	227	0	227	0.00136
+Buchavirus hiberniae	2955551	S	75	0	75	0.00045
+Buchavirus faecalis	2955550	S	53	0	53	0.00032
+Buchavirus splanchnicus	2955555	S	38	0	38	0.00023
+Buchavirus copri	2955549	S	31	0	31	0.00019
+Buchavirus oralis	2955554	S	25	0	25	0.00015
+Buchavirus coli	2955548	S	18	0	18	0.00011
+Buchavirus hominis	2955552	S	14	0	14	0.00008
+Buorbuivirus hominis	2955559	S	474	0	474	0.00284
+Aurodevirus hiberniae	2955382	S	4472	0	4472	0.02677
+Aurodevirus intestinalis	2955384	S	96	0	96	0.00057
+Aurodevirus hominis	2955383	S	59	0	59	0.00035
+Birpovirus hominis	2955499	S	1017	0	1017	0.00609
+Birpovirus hiberniae	2955498	S	484	0	484	0.00290
+Besingivirus coli	2955429	S	26	0	26	0.00016
+Cohcovirus splanchnicus	2955712	S	1072	0	1072	0.00642
+Cohcovirus hiberniae	2955711	S	341	0	341	0.00204
+Canhaevirus hiberniae	2955579	S	699	0	699	0.00418
+Canhaevirus faecalis	2955578	S	360	0	360	0.00215
+Culoivirus faecalis	2955726	S	81	0	81	0.00048
+Culoivirus intestinalis	2955727	S	64	0	64	0.00038
+Culoivirus americanus	2955725	S	55	0	55	0.00033
+Kingevirus communis	2956060	S	3276	0	3276	0.01961
+Kahucivirus intestinalis	2956048	S	55	0	55	0.00033
+Junduvirus communis	2956034	S	1080	0	1080	0.00646
+Junduvirus copri	2956035	S	112	0	112	0.00067
+Kahnovirus oralis	2956047	S	579	0	579	0.00347
+Kahnovirus copri	2956046	S	312	0	312	0.00187
+Kehishuvirus primarius	2956053	S	133	0	133	0.00080
+Kehishuvirus splanchnicus	2956054	S	61	0	61	0.00037
+Mahlunavirus rarus	2956179	S	153	0	153	0.00092
+Kolpuevirus hominis	2956064	S	33	0	33	0.00020
+Kolpuevirus coli	2956063	S	20	0	20	0.00012
+Lahndsivirus rarus	2956099	S	58	0	58	0.00035
+Paundivirus hollandii	2956268	S	42	0	42	0.00025
+Lebriduvirus gastrointestinalis	2956106	S	27	0	27	0.00016
+Pipoluvirus rarus	2956321	S	24	0	24	0.00014
+Pamirivirus faecium	2956255	S	22	0	22	0.00013
+Punavirus P1	10678	S	3308	214	3522	0.02108
+Punavirus SJ46	2560732	S	2888	0	2888	0.01729
+Punavirus RCS47	2560452	S	1090	779	1869	0.01119
+Drulisvirus altogao	2733599	S	117	339	456	0.00273
+Drulisvirus F19	1920780	S	59	311	370	0.00221
+Drulisvirus SU503	1920778	S	49	267	316	0.00189
+Drulisvirus KpV74	2733604	S	28	98	126	0.00075
+Drulisvirus Kp2	1980955	S	23	173	196	0.00117
+Drulisvirus myPSH1235	2733606	S	16	79	95	0.00057
+Drulisvirus KpV48	2733603	S	16	103	119	0.00071
+Drulisvirus KP34	1920777	S	13	77	90	0.00054
+Drulisvirus SU552A	1920779	S	10	81	91	0.00054
+Koutsourovirus Pec	3430275	S	84	0	84	0.00050
+Kayfunavirus GA2A	2733638	S	52	273	325	0.00195
+Kayfunavirus SFPH2	2733647	S	18	155	173	0.00104
+Kayfunavirus SH4	2733632	S	16	189	205	0.00123
+Kayfunavirus Vec13	2282173	S	15	0	15	0.00009
+Kayfunavirus Ro45lw	2733643	S	11	61	72	0.00043
+Kayfunavirus K1F	2733640	S	11	210	221	0.00132
+Kayfunavirus F	2733637	S	10	293	303	0.00181
+Apdecimavirus AP10	2732775	S	14	26	40	0.00024
+Foetvirus P1723	3428803	S	11	0	11	0.00007
+Pettyvirus petty	2733321	S	1459	0	1459	0.00873
+Daemvirus acibel007	2733315	S	26	0	26	0.00016
+Gajwadongvirus ECBP5	2733916	S	101	130	231	0.00138
+Gajwadongvirus PP99	2733917	S	34	44	78	0.00047
+Stompvirus BF2512	2733346	S	106	0	106	0.00063
+Stubburvirus LKA1	1985731	S	138	0	138	0.00083
+Cinvestavvirus PaMx74	3427948	S	1812	0	1812	0.01085
+Donnerlittchenvirus donnerlittchenvirus	3428316	S	369	0	369	0.00221
+Xooduovirus QDWS359	3433525	S	175	0	175	0.00105
+Xooduovirus Xoosp2	2956702	S	134	0	134	0.00080
+Abidjanvirus PaMx11	3425958	S	168	40	208	0.00124
+Ghuizhouvirus A1432	3429002	S	48	0	48	0.00029
+Mallosvirus mallos	3430621	S	21	0	21	0.00013
+Yuavirus MP1412	3433575	S	61	530	591	0.00354
+Yuavirus LKO4	3433573	S	42	541	583	0.00349
+Yuavirus yua	3433577	S	38	179	217	0.00130
+Yuavirus PAE1	3433576	S	29	358	387	0.00232
+Yuavirus M6	3433574	S	23	0	23	0.00014
+Pseudotevenvirus gap161	2844034	S	267	23	290	0.00174
+Pseudotevenvirus lee	2844036	S	30	2	32	0.00019
+Pseudotevenvirus margaery	2843955	S	24	0	24	0.00014
+Pseudotevenvirus leb	2844035	S	22	1	23	0.00014
+Karamvirus mypsh1140	2956050	S	67	0	67	0.00040
+Karamvirus cc31	1913656	S	12	167	179	0.00107
+Moonvirus cf1	2560383	S	15	78	93	0.00056
+Centumtrigintavirus cv133	3427844	S	48	0	48	0.00029
+Slopekvirus pht4A	2956467	S	12	0	12	0.00007
+Lasallevirus Acj61	3430339	S	170	0	170	0.00102
+Tulanevirus aes12	1921530	S	37	72	109	0.00065
+Angelvirus px29	2955358	S	11	0	11	0.00007
+Ferozepurvirus PS1	3059999	S	1480	0	1480	0.00886
+Ferozepurvirus pAEv1810	3059998	S	241	0	241	0.00144
+Streptococcus phage SMP	413066	S	402	0	402	0.00241
+Streptococcus phage Str-PAP-1	1589270	S	268	0	268	0.00160
+Escherichia phage HK639	906669	S	137	0	137	0.00082
+Enterobacteria phage phi80	10713	S	86	0	86	0.00051
+Bacteroides phage B124-14	1105171	S	74	0	74	0.00044
+Klebsiella phage phiKO2	255431	S	52	0	52	0.00031
+Gordonia phage GMA1	1647470	S	51	0	51	0.00031
+Staphylococcus phage SPbeta-like	1732063	S	44	0	44	0.00026
+Methanoculleus virus L4768	2856180	S	34	0	34	0.00020
+Shigella phage SfIV	1407493	S	31	0	31	0.00019
+Salmonella phage SSU5	1177632	S	31	0	31	0.00019
+Xanthomonas citri phage CP2	1188795	S	31	0	31	0.00019
+Lactococcus phage ul36	114416	S	29	0	29	0.00017
+Lactococcus phage 28201	1871678	S	28	0	28	0.00017
+Bacteroides phage B40-8	99179	S	28	0	28	0.00017
+Lactococcus phage Tuc2009	35241	S	23	0	23	0.00014
+Nocardia phage NBR1	1109711	S	18	0	18	0.00011
+Vibrio phage VvAW1	1168281	S	18	0	18	0.00011
+Enterobacteria phage mEp237	1147151	S	17	0	17	0.00010
+Enterobacteria phage HK225	1147144	S	16	0	16	0.00010
+Escherichia phage D6	2014434	S	15	0	15	0.00009
+Lactococcus phage 63301	1871687	S	13	0	13	0.00008
+Lactococcus phage bIL285	151535	S	13	0	13	0.00008
+Escherichia phage TL-2011b	1124654	S	12	0	12	0.00007
+Tsukamurella phage TPA2	981330	S	12	0	12	0.00007
+Salmonella phage SPN3UB	1147140	S	12	0	12	0.00007
+Enterobacteria phage ES18	101570	S	11	0	11	0.00007
+Pseudomonas phage PS-1	1573458	S	11	0	11	0.00007
+Enterobacteria phage P4	10680	S	10	0	10	0.00006
+Gordonia phage GMA4	1647471	S	10	0	10	0.00006
+Lactobacillus phage JCL1032	37105	S	10	0	10	0.00006
+Lactococcus phage r1t	43685	S	10	0	10	0.00006
+Sugarlandvirus IME260	2560539	S	265	365	630	0.00377
+Sugarlandvirus sugarland	2560546	S	140	202	342	0.00205
+Shenzhenvirus AhSzw1	2733999	S	162	259	421	0.00252
+Shenzhenvirus AhSzq1	2733998	S	146	245	391	0.00234
+Moazamivirus SE131	3060310	S	284	0	284	0.00170
+Moazamivirus 711	3060309	S	260	0	260	0.00156
+Brussowvirus CHPC1042	3059795	S	362	0	362	0.00217
+Brussowvirus 20617	3059794	S	67	0	67	0.00040
+Brussowvirus CHPC1230	3059798	S	11	0	11	0.00007
+Moineauvirus mv7A5	3060352	S	85	0	85	0.00051
+Cbunavirus A41	2845779	S	45	0	45	0.00027
+Cbunavirus Kc283	3059853	S	20	0	20	0.00012
+Cbunavirus possum	3059854	S	16	0	16	0.00010
+Ithacavirus SP058	2170216	S	25	68	93	0.00056
+Ithacavirus SP076	2170217	S	10	27	37	0.00022
+Pylasvirus pylas	2845095	S	41	0	41	0.00025
+Pylasvirus KpCHEMY26	2845089	S	16	0	16	0.00010
+Triduovirus Tr2	2956556	S	205	0	205	0.00123
+Moovirus moo	3060392	S	32	0	32	0.00019
+Kaypoctavirus KP8	2845088	S	10	26	36	0.00022
+Exceevirus Xc38	2955875	S	37	0	37	0.00022
+Aorunvirus V12	2846074	S	14	0	14	0.00008
+Inbricusvirus inbricus	2845970	S	17	0	17	0.00010
+Waedenswilvirus S6	2844164	S	14	0	14	0.00008
+Escherichia phage vB_EcoS_XY1	2681674	S	24	0	24	0.00014
+Escherichia virus fEg-Eco19	2900297	S	21	0	21	0.00013
+Escherichia phage vB_EcoS_fFiEco03	2762427	S	15	0	15	0.00009
+Kagunavirus K1H	1911010	S	123	450	573	0.00343
+Kagunavirus K1G	1911008	S	76	304	380	0.00227
+Enterobacter phage phiEap-2	1701257	S	127	0	127	0.00076
+Jerseyvirus SE2	2005699	S	13	10	23	0.00014
+Bielevirus phiO18P	393598	S	277	0	277	0.00166
+Senquatrovirus SEN4	2734072	S	128	0	128	0.00077
+Piscesmortuivirus LPM4	3060630	S	90	0	90	0.00054
+Felsduovirus SEN8	2734064	S	40	0	40	0.00024
+Felsduovirus RE2010	2734063	S	12	0	12	0.00007
+Gemsvirus gv5004652	2955946	S	68	0	68	0.00041
+Eganvirus EtG	2734059	S	17	37	54	0.00032
+Wadgaonvirus wv5004651	2956672	S	56	0	56	0.00034
+Novemvirus T5282H	2844122	S	56	0	56	0.00034
+Reginaelenavirus rv3LV2017	2734071	S	36	0	36	0.00022
+Irrigatiovirus SI7	2846104	S	17	0	17	0.00010
+Vimunumvirus ST147VIM1phi71	2845097	S	11	0	11	0.00007
+Phitrevirus phi3	2734069	S	10	0	10	0.00006
+Sharonstreetvirus A18P4	2956440	S	229	32	261	0.00156
+Sharonstreetvirus LAh7	2956442	S	147	63	210	0.00126
+Sharonstreetvirus BUCT551	2956441	S	57	29	86	0.00051
+Yonseivirus soft	2845108	S	31	0	31	0.00019
+Yonseivirus seifer	2845104	S	30	0	30	0.00018
+Yonseivirus N137	2845093	S	24	0	24	0.00014
+Gwanakrovirus SNUABM08	2955966	S	87	0	87	0.00052
+Salvovirus salvo	2560847	S	42	0	42	0.00025
+Dunedinvirus JS26	2955840	S	36	0	36	0.00022
+Erwinia phage vB_EamM_Caitlin	1883379	S	519	292	811	0.00485
+Erwinia phage vB_EamM_ChrisDB	1883371	S	96	50	146	0.00087
+Machinavirus machina	2169990	S	55	54	109	0.00065
+Nipunavirus PaMx25	1982241	S	64	478	542	0.00324
+Nipunavirus PAJD1	3431160	S	41	0	41	0.00025
+Nipunavirus quinobequin	3431161	S	37	80	117	0.00070
+Nipunavirus Doca3	3431158	S	26	0	26	0.00016
+Nipunavirus JG054	3431159	S	16	0	16	0.00010
+Shangdongvirus ply2008005c	3432383	S	136	0	136	0.00081
+Torvergatavirus MMDA13	3432939	S	31	0	31	0.00019
+Vequintavirus V5	1914853	S	19	236	255	0.00153
+Vequintavirus murica	2560448	S	16	203	219	0.00131
+Vequintavirus JES2013	1914854	S	12	136	148	0.00089
+Henunavirus SNUABM01	2844165	S	23	0	23	0.00014
+Seunavirus GAP31	1914895	S	15	36	51	0.00031
+Skunavirus M1127	2845457	S	75	473	548	0.00328
+Skunavirus sv145	2845477	S	14	209	223	0.00133
+Skunavirus CHPC958	2845399	S	13	40	53	0.00032
+Toutatisvirus toutatis	2734150	S	754	0	754	0.00451
+Taranisvirus taranis	2734146	S	682	0	682	0.00408
+Septimatrevirus UFRH1	3432366	S	10	0	10	0.00006
+Mushuvirus mushu	2734119	S	488	0	488	0.00292
+Plateaulakevirus pv4L372XY	2843650	S	92	0	92	0.00055
+Plateaulakevirus pv2L372X	2843647	S	45	0	45	0.00027
+Gustavvirus mahdia	2560505	S	185	40	225	0.00135
+Gustavvirus gustav	2560501	S	162	28	190	0.00114
+Lagaffevirus lagaffe	2734112	S	416	0	416	0.00249
+Pamexvirus PaMx28	1982357	S	114	0	114	0.00068
+Pamexvirus phiH2	3431348	S	27	0	27	0.00016
+Pamexvirus AAT1	3431346	S	11	0	11	0.00007
+Brigitvirus brigit	2734096	S	389	0	389	0.00233
+Kolesnikvirus Ea214	1965384	S	65	10	75	0.00045
+Kolesnikvirus M7	1985307	S	25	15	40	0.00024
+Labanvirus laban	2844289	S	333	0	333	0.00199
+Audreyjarvisvirus av949	2845184	S	29	0	29	0.00017
+Audreyjarvisvirus L47	2845480	S	20	0	20	0.00012
+Audreyjarvisvirus LW81	2845421	S	16	0	16	0.00010
+Lactococcus phage bIL309	151537	S	47	0	47	0.00028
+Lactococcus phage bIL286	151536	S	35	0	35	0.00021
+Lactococcus phage 4268	201847	S	25	0	25	0.00015
+Sandinevirus BK5T	2845191	S	22	0	22	0.00013
+Eponavirus epona	2734105	S	273	0	273	0.00163
+Alcyoneusvirus RaK2	2560545	S	44	122	166	0.00099
+Alcyoneusvirus K641	2560541	S	21	58	79	0.00047
+Schiekvirus EFP01	2734044	S	11	33	44	0.00026
+Mooreparkvirus Lb3381	632112	S	42	0	42	0.00025
+Klumppvirus A9	2560358	S	26	0	26	0.00016
+Hopescreekvirus LfeInf	2845136	S	20	0	20	0.00012
+Popoffvirus pv56	2560283	S	230	0	230	0.00138
+Agtrevirus SKML39	2169690	S	11	97	108	0.00065
+Kuttervirus pertopsoe	2846138	S	12	70	82	0.00049
+Jolieduovirus lemuria	2956025	S	62	0	62	0.00037
+Enterobacteria phage mEp390	1147158	S	21	0	21	0.00013
+Cronobacter phage ENT39118	984175	S	11	0	11	0.00007
+Lughvirus lugh	2734248	S	198	0	198	0.00119
+Oengusvirus oengus	2734262	S	194	0	194	0.00116
+Kunmingvirus kv2D05	2956096	S	45	0	45	0.00027
+Kunmingvirus kv4D05	2956097	S	27	0	27	0.00016
+Alexandravirus SNUABM17	3059702	S	23	0	23	0.00014
+Alexandravirus SNUABM32	3059707	S	15	0	15	0.00009
+Alexandravirus SNUABM3	3059705	S	11	0	11	0.00007
+Sircambvirus KpV79	3432470	S	10	0	10	0.00006
+Gesputvirus gsput1	2560500	S	117	0	117	0.00070
+Astrithrvirus astrithr	2846123	S	98	0	98	0.00059
+Sabourvirus sv4HA13	2844175	S	37	0	37	0.00022
+Cronobacter phage CR5	1195085	S	66	12	78	0.00047
+Miamivirus miami	3060305	S	84	0	84	0.00050
+Lastavirus lasta	2845090	S	22	0	22	0.00013
+Lastavirus sopranogao	2845109	S	14	0	14	0.00008
+Fremauxvirus fv1706	2845155	S	15	0	15	0.00009
+Fremauxvirus CHPC971	2845405	S	15	0	15	0.00009
+Lactococcus phage asccphi28	503388	S	54	0	54	0.00032
+Claudivirus Goe4	2843768	S	12	0	12	0.00007
+Cobrasixvirus cobrasix	3059893	S	78	0	78	0.00047
+Lambdavirus DE3	3430323	S	72	0	72	0.00043
+Gamtrevirus GMA3	2560494	S	63	0	63	0.00038
+Maaswegvirus Kp24	3060175	S	57	0	57	0.00034
+Seoulvirus SPN3US	1984796	S	55	0	55	0.00033
+Chopinvirus KSY1	388452	S	54	0	54	0.00032
+Titanvirus rctitan	1982575	S	17	32	49	0.00029
+Brunovirus SEN34	2560731	S	47	0	47	0.00028
+Sawaravirus WGPS2	2844234	S	46	0	46	0.00028
+Siatvirus Lz245	3060704	S	42	0	42	0.00025
+Sashavirus sasha	2734275	S	41	0	41	0.00025
+Salmonella phage SEN22	1647458	S	16	0	16	0.00010
+Lentavirus PMBT5	2734244	S	38	0	38	0.00023
+Emalynvirus cozz	2560490	S	17	1	18	0.00011
+Emalynvirus troje	2560511	S	17	1	18	0.00011
+Kilunavirus KL1	1921548	S	31	0	31	0.00019
+Krampusvirus krampus	2734242	S	30	0	30	0.00018
+Murrayvirus lumpael	2734260	S	11	14	25	0.00015
+Pankowvirus pv1717	2844169	S	16	0	16	0.00010
+Pankowvirus YYZ2008	2844135	S	10	0	10	0.00006
+Halfdanvirus halfdan	3429154	S	28	0	28	0.00017
+Ravinvirus N15	40631	S	25	0	25	0.00015
+Radostvirus ev099	2844247	S	25	0	25	0.00015
+Teubervirus Q1	2845481	S	11	0	11	0.00007
+Maxrubnervirus PMBT3	2734251	S	24	0	24	0.00014
+Immutovirus immuto	2955989	S	23	0	23	0.00014
+Delepquintavirus DLP5	2560782	S	22	0	22	0.00013
+Predatorvirus predator	1982365	S	20	0	20	0.00012
+Juiceboxvirus juicebox	2734241	S	19	0	19	0.00011
+Sortsnevirus IME279	2734190	S	13	0	13	0.00008
+Hawkeyevirus hawkeye	2169910	S	17	0	17	0.00010
+Gordtnkvirus gordtnk2	1982219	S	17	0	17	0.00010
+Bievrevirus bv4A7	2844174	S	17	0	17	0.00010
+Myrnavirus phabba	3430982	S	15	0	15	0.00009
+Axeltriavirus AXL3	3059753	S	16	0	16	0.00010
+Rauchvirus BPP1	194699	S	16	0	16	0.00010
+Lokivirus loki	2560268	S	14	0	14	0.00008
+Cronusvirus cronus	2005060	S	15	0	15	0.00009
+Gorganvirus isfahan	2560650	S	15	0	15	0.00009
+Peatvirus peat2	2560629	S	12	0	12	0.00007
+Glaedevirus gv2H10	2844173	S	12	0	12	0.00007
+Ripduovirus RP12	2560700	S	10	0	10	0.00006
+Elvirus EL	1984787	S	10	0	10	0.00006
+Tobamovirus fructirugosum	3432872	S	3650	0	3650	0.02185
+Tobamovirus viridimaculae	3432895	S	526	0	526	0.00315
+Tobamovirus tomatotessellati	3432892	S	134	0	134	0.00080
+Tobamovirus capsici	3432865	S	97	0	97	0.00058
+Tobamovirus mititessellati	3432879	S	18	0	18	0.00011
+Tobamovirus tropici	3432893	S	11	0	11	0.00007
+Potexvirus pepini	3433856	S	15	0	15	0.00009
+Allexivirus alphallii	3433708	S	10	0	10	0.00006
+Tymovirus chayotis	3047740	S	14	0	14	0.00008
+Alphacarmovirus dianthi	3047728	S	11	0	11	0.00007
+Kinglevirus lutadaptatum	2845070	S	135	0	135	0.00081
+Gihfavirus pelohabitans	2844652	S	97	0	97	0.00058
+Nehpavirus caenenecus	2845672	S	12	0	12	0.00007
+Ticahravirus asiovicinum	2846447	S	16	0	16	0.00010
+Cardiovirus rueckerti	3427730	S	13	0	13	0.00008
+Wenzhou picorna-like virus 47	1923634	S	51	0	51	0.00031
+Hubei picorna-like virus 63	1923146	S	30	9	39	0.00023
+Wuhan insect virus 23	1923727	S	26	0	26	0.00016
+Picalivirus A	1224515	S	100	0	100	0.00060
+Gequatrovirus G4	1986034	S	92	8	100	0.00060
+Parabacteroides phage YZ-2015b	1655645	S	99	0	99	0.00059
+Parabacteroides phage YZ-2015a	1655644	S	15	0	15	0.00009
+Gemykrogvirus sewopo1	2844636	S	23	0	23	0.00014
+Genomoviridae sp.	2202565	S	14	0	14	0.00008
+Betapolyomavirus hominis	1891762	S	25	1	26	0.00016
+Betapolyomavirus secuhominis	1891763	S	16	0	16	0.00010
+Alphapolyomavirus quintihominis	1891726	S	24	0	24	0.00014
+Inovirus M13	1977402	S	77	0	77	0.00046
+Human feces pecovirus	1820160	S	50	0	50	0.00030

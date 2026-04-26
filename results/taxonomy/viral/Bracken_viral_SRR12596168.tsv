@@ -1,0 +1,24 @@
+name	taxonomy_id	taxonomy_lvl	kraken_assigned_reads	added_reads	new_est_reads	fraction_total_reads
+Tobamovirus fructirugosum	3432872	S	19225	0	19225	0.63468
+Tobamovirus viridimaculae	3432895	S	1507	0	1507	0.04975
+Tobamovirus tomatotessellati	3432892	S	789	0	789	0.02605
+Tobamovirus capsici	3432865	S	489	0	489	0.01614
+Tobamovirus tropici	3432893	S	68	0	68	0.00224
+Tobamovirus mititessellati	3432879	S	33	0	33	0.00109
+Tobamovirus tabaci	3432891	S	16	0	16	0.00053
+Betacoronavirus pandemicum	3418604	S	2593	0	2593	0.08560
+Betacoronavirus gravedinis	3433757	S	203	29	232	0.00766
+Cripavirus ropadi	3048297	S	12	0	12	0.00040
+Gihfavirus pelohabitans	2844652	S	507	0	507	0.01674
+Kinglevirus lutadaptatum	2845070	S	353	0	353	0.01165
+Nehpavirus caenenecus	2845672	S	27	0	27	0.00089
+Kowinovirus pelenecus	2845117	S	11	0	11	0.00036
+Hubei picorna-like virus 61	1923144	S	78	0	78	0.00258
+Wenzhou picorna-like virus 47	1923634	S	15	0	15	0.00050
+Bocaparvovirus primate2	3052041	S	2279	325	2604	0.08597
+Bocaparvovirus primate1	3052040	S	950	542	1492	0.04926
+Inovirus M13	1977402	S	12	0	12	0.00040
+Carjivirus communis	2955582	S	188	0	188	0.00621
+Carjivirus hominis	2955583	S	19	0	19	0.00063
+Burzaovirus intestinihominis	2955562	S	10	0	10	0.00033
+Punavirus P1	10678	S	10	0	10	0.00033

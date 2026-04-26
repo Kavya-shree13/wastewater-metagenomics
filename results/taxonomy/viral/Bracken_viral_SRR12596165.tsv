@@ -1,0 +1,31 @@
+name	taxonomy_id	taxonomy_lvl	kraken_assigned_reads	added_reads	new_est_reads	fraction_total_reads
+Tobamovirus fructirugosum	3432872	S	29186	0	29186	0.81011
+Tobamovirus tomatotessellati	3432892	S	1752	0	1752	0.04863
+Tobamovirus viridimaculae	3432895	S	1379	0	1379	0.03828
+Tobamovirus capsici	3432865	S	882	0	882	0.02448
+Tobamovirus tropici	3432893	S	127	0	127	0.00353
+Tobamovirus mititessellati	3432879	S	62	0	62	0.00172
+Tobamovirus tabaci	3432891	S	20	0	20	0.00056
+Carlavirus latensallii	3427762	S	13	0	13	0.00036
+Kinglevirus lutadaptatum	2845070	S	471	0	471	0.01307
+Gihfavirus pelohabitans	2844652	S	455	0	455	0.01263
+Nehpavirus caenenecus	2845672	S	86	0	86	0.00239
+Kowinovirus pelenecus	2845117	S	16	0	16	0.00044
+Betacoronavirus pandemicum	3418604	S	722	0	722	0.02004
+Hubei picorna-like virus 61	1923144	S	116	0	116	0.00322
+Wuhan insect virus 23	1923727	S	27	0	27	0.00075
+Carjivirus communis	2955582	S	283	0	283	0.00786
+Carjivirus hominis	2955583	S	48	0	48	0.00133
+Burzaovirus coli	2955560	S	14	0	14	0.00039
+Blohavirus americanus	2955510	S	16	0	16	0.00044
+Blohavirus faecalis	2955511	S	12	0	12	0.00033
+Aurodevirus hiberniae	2955382	S	16	0	16	0.00044
+Kingevirus communis	2956060	S	24	0	24	0.00067
+Punavirus P1	10678	S	21	0	21	0.00058
+Ferozepurvirus PS1	3059999	S	13	0	13	0.00036
+Lambdavirus DE3	3430323	S	12	0	12	0.00033
+Bocaparvovirus primate1	3052040	S	169	6	175	0.00486
+Bocaparvovirus primate2	3052041	S	27	0	27	0.00075
+Inovirus M13	1977402	S	19	0	19	0.00053
+Parabacteroides phage YZ-2015b	1655645	S	18	0	18	0.00050
+Human feces pecovirus	1820160	S	14	0	14	0.00039

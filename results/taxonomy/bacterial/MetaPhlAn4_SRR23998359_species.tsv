@@ -1,0 +1,525 @@
+species	species_id	abundance
+Aliarcobacter cryaerophilus	28198	7.567553
+Acidovorax temperans	80878	1.816456
+Cloacibacterium caeni	2004710	1.502801
+Aeromonas caviae	648	1.276604
+Faecalibacterium prausnitzii	853	1.275925
+Eubacterium rectale	39491	1.138555
+Streptococcus suis	1307	0.942462
+Acinetobacter johnsonii	40214	0.617567
+Bacteroides graminisolvens	477666	0.611627
+Macellibacteroides fermentans	879969	0.592707
+Aeromonas media	651	0.452574
+Acetobacteroides hydrogenigenes	979970	0.398669
+Alistipes putredinis	28117	0.372845
+Rivicola pingtungensis	1054498	0.341574
+Prevotella copri clade A	165179	0.334046
+Phocaeicola vulgatus	821	0.309209
+Acinetobacter parvus	134533	0.301006
+Pseudomonas alcaligenes	43263	0.270706
+Bacteroides uniformis	820	0.239604
+Alistipes onderdonkii	328813	0.232778
+Flavobacterium sp 9R	2653143	0.205752
+Ruminococcus bromii	40518	0.198732
+Phocaeicola paurosaccharolyticus	732242	0.189408
+Aeromonas taiwanensis	633417	0.180772
+Arcobacter suis	1278212	0.17388
+Sulfurospirillum sp UCH001	1581011	0.171483
+Coprococcus eutactus	33043	0.161213
+Lachnospira pectinoschiza	28052	0.154731
+Sutterella wadsworthensis	40545	0.154332
+GGB16040 SGB9347		0.152127
+GGB3256 SGB4303		0.150896
+Bacteroides stercoris	46506	0.147706
+Barnesiella intestinihominis	487174	0.14643
+Phocaeicola dorei	357276	0.131859
+Gemmiger formicilis	745368	0.130652
+Roseburia faecis	301302	0.12727
+Acidovorax delafieldii	47920	0.126303
+Alistipes shahii	328814	0.115227
+GGB6612 SGB9346		0.114515
+Aliarcobacter butzleri	28197	0.112694
+Cutibacterium acnes	1747	0.112199
+GGB9635 SGB15106		0.108249
+GGB6601 SGB9333		0.104849
+Faecalibacterium SGB15346		0.103925
+Bacteroides ovatus	28116	0.103834
+Lachnospira eligens	39485	0.099915
+Clostridium sp 1001270H 150608 G6	2787102	0.099746
+GGB6608 SGB9342		0.098635
+Aeromonas allosaccharophila	656	0.089909
+Tolumonas auensis	43948	0.088493
+GGB3345 SGB9340		0.088314
+Odoribacter splanchnicus	28118	0.088105
+Prevotella copri clade C	165179	0.086576
+Alistipes sp ZOR0009	1339253	0.085171
+Oscillibacter sp ER4	1519439	0.081388
+Bacteroides luti	1297750	0.080972
+Aeromonas hydrophila	644	0.078061
+Alicycliphilus SGB61891		0.077378
+GGB3277 SGB4327		0.073012
+Alistipes finegoldii	214856	0.072775
+Blautia faecis	871665	0.070921
+Flavobacterium sasangense	503361	0.070764
+Dorea longicatena	88431	0.069548
+GGB781 SGB1024		0.069209
+Bacteroides caccae	47678	0.068561
+Phocaeicola plebeius	310297	0.065715
+GGB80011 SGB15265		0.064201
+Ideonella dechloratans	36863	0.062659
+Faecalibacterium SGB15315		0.062238
+Ruminococcus torques	33039	0.06219
+Parabacteroides distasonis	823	0.060795
+Roseburia inulinivorans	360807	0.058652
+GGB4599 SGB6362		0.056412
+Comamonas denitrificans	117506	0.053857
+GGB3278 SGB4328		0.05371
+Phocaeicola massiliensis	204516	0.05324
+Duodenibacillus massiliensis	1852381	0.052402
+Roseburia sp AF02 12	2293126	0.052047
+Clostridium sp AF34 10BH	2293011	0.051899
+Bacteroides eggerthii	28111	0.050302
+Acidovorax caeni	343013	0.050299
+Staphylococcus SGB6340		0.05024
+Clostridiaceae bacterium	1898204	0.050081
+Bacteroides xylanisolvens	371601	0.047265
+Phocaeicola coprocola	310298	0.04621
+Empedobacter falsenii	343874	0.045799
+Acinetobacter towneri	202956	0.045134
+Acidovorax sp 210 6	2699468	0.045095
+Bacteroides thetaiotaomicron	818	0.044799
+GGB4596 SGB6358		0.043923
+Pseudomonas fluvialis	1793966	0.043692
+Eubacterium ventriosum	39496	0.042093
+Clostridium sp AF36 4	2293015	0.040765
+GGB51647 SGB4348		0.040342
+Candidatus Cibionibacter quicibialis	2500537	0.040074
+Bacteroides fragilis	817	0.039791
+Escherichia coli	562	0.039721
+GGB4571 SGB6317		0.039114
+Waltera intestinalis	2606635	0.039106
+Pelobacter propionicus	29543	0.038184
+Aeromonas veronii	654	0.038168
+Aliarcobacter cibarius	255507	0.038007
+Candidatus Gastranaerophilales bacterium	2137880	0.037916
+GGB1495 SGB2071		0.037831
+Bacteroides cellulosilyticus	246787	0.03658
+Epilithonimonas hominis	420404	0.036215
+Pseudomonas oleovorans	301	0.035865
+Alistipes SGB2313		0.035779
+Acidovorax sp BoFeN1	1231053	0.035482
+Dialister invisus	218538	0.034493
+Ruminococcus bicirculans	1160721	0.033543
+Uruburuella suis	252130	0.033099
+Ruminococcus lactaris	46228	0.031921
+Moraxella osloensis	34062	0.031684
+Ruminococcus sp BSD2780120874 150323 B10	2787127	0.031387
+Roseburia intestinalis	166486	0.031167
+GGB9708 SGB15234		0.030888
+Roseburia hominis	301301	0.030843
+Butyricimonas SGB15260		0.029772
+Lactococcus raffinolactis	1366	0.029677
+Prevotella copri clade B	165179	0.029533
+Dysosmobacter welbionis	2093857	0.02937
+Parabacteroides merdae	46503	0.028535
+Dysosmobacter sp BX15	2763042	0.027699
+Blautia wexlerae	418240	0.027243
+Bacteroides finegoldii	338188	0.02633
+Eubacterium SGB6276		0.025098
+GGB80011 SGB15267		0.024073
+GGB4684 SGB6478		0.023376
+Pseudomonas defluvii	1876757	0.023201
+Alistipes communis	2585118	0.021857
+Clostridium sp AM49 4BH	2293035	0.021856
+Pseudomonas guangdongensis	1245526	0.021734
+Zoogloea ramigera	350	0.021363
+Akkermansia muciniphila	239935	0.02111
+Cloacibacterium rupense	517423	0.021042
+Brevundimonas vesicularis	41276	0.020972
+Ruminococcus SGB4421		0.020347
+Coprococcus comes	410072	0.020173
+Collinsella aerofaciens	74426	0.020045
+Rikenellaceae bacterium	2049048	0.018935
+Prevotella SGB1680		0.018668
+GGB9602 SGB15031		0.018627
+Aquaspirillum sp LM1	1938604	0.018517
+GGB9634 SGB15093		0.018231
+GGB3746 SGB5089		0.017986
+Acetoanaerobium noterae	745369	0.017676
+Sebaldella termitidis	826	0.017141
+GGB4605 SGB6376		0.016878
+Blautia glucerasea	536633	0.016691
+Butyricimonas virosa	544645	0.016596
+Bacteroidales bacterium CF	1400053	0.016506
+Anaerostipes hadrus	649756	0.015984
+Agathobaculum butyriciproducens	1628085	0.015499
+Enterobacter asburiae	61645	0.015489
+GGB4567 SGB6308		0.01546
+Parasutterella excrementihominis	487175	0.015434
+Fusicatenibacter saccharivorans	1150298	0.015374
+Pseudomonas stutzeri	316	0.015339
+Ruminococcus gnavus	33038	0.015268
+Laribacter hongkongensis	168471	0.015014
+GGB9758 SGB15368		0.014826
+Prevotella sp 885	2022527	0.014687
+Ruminococcus bovis	2564099	0.014681
+Bacteroides salyersiae	291644	0.014618
+Phascolarctobacterium faecium	33025	0.014579
+Azospira oryzae	146939	0.014531
+GGB41936 SGB59041		0.014515
+Faecalicatena fissicatena	290055	0.014403
+Prevotella copri clade D	165179	0.0143
+Phocaeicola SGB6473		0.013778
+Clostridiales bacterium KLE1615	1715004	0.013634
+Odoribacter laneus	626933	0.013417
+Blautia massiliensis	1737424	0.013401
+Flavobacterium proteolyticum	2911683	0.013328
+Bifidobacterium longum	216816	0.013306
+Lactococcus chungangensis	451457	0.012395
+Aeromonas sanarellii	633415	0.01222
+GGB1266 SGB1699		0.012143
+Citrobacter freundii	546	0.01208
+Ruminococcus callidus	40519	0.012033
+GGB3267 SGB4317		0.011995
+Zoogloea sp 1C4	2570190	0.01178
+Enterobacter roggenkampii	1812935	0.011738
+GGB9747 SGB15356		0.011734
+Seleniivibrio woodruffii	1078050	0.011672
+Azonexus hydrophilus	418702	0.01166
+GGB3175 SGB4191		0.011647
+Dorea formicigenerans	39486	0.011636
+GGB53985 SGB6367		0.011571
+Arcobacter caeni	1912877	0.011442
+Eubacterium siraeum	39492	0.011201
+Phycicoccus elongatus	101689	0.011186
+Pseudoxanthomonas mexicana	128785	0.011033
+Prevotella copri clade G	165179	0.010995
+GGB9713 SGB15249		0.010899
+Phascolarctobacterium succinatutens	626940	0.010841
+Paludibacter propionicigenes	185300	0.010592
+Butyricimonas faecihominis	1472416	0.01058
+Anaerotignum faecicola	2358141	0.010194
+GGB3281 SGB4335		0.010154
+GGB6012 SGB8640		0.010134
+Butyricimonas paravirosa	1472417	0.010022
+Blautia obeum	40520	0.009902
+Pseudoarcobacter acticola	1849015	0.009772
+GGB4578 SGB6328		0.009709
+Bradyrhizobium viridifuturi	1654716	0.00948
+Bifidobacterium adolescentis	1680	0.009459
+Prevotellamassilia timonensis	1852370	0.009411
+Dysgonomonas mossii	163665	0.009162
+Lactococcus lactis	1358	0.009111
+Faecalibacillus intestinalis	1982626	0.009102
+GGB1632 SGB2240		0.00877
+GGB33469 SGB15236		0.008602
+GGB6565 SGB9274		0.008571
+Rhodococcus fascians	1828	0.008547
+Alistipes senegalensis	1288121	0.008506
+Faecalicoccus SGB6321		0.008255
+Holdemanella porci	2652276	0.008248
+GGB9677 SGB15180		0.008205
+Defluviitoga tunisiensis	1006576	0.007976
+Dialister hominis	2582419	0.00786
+GGB9635 SGB15103		0.007839
+Bacteroides intestinalis	329854	0.007796
+Eubacterium sp AF34 35BH	2293107	0.007754
+Acinetobacter ursingii	108980	0.007711
+GGB4579 SGB6329		0.007703
+Paraprevotella clara	454154	0.00754
+Prevotella stercorea	363265	0.007516
+GGB57993 SGB79614		0.007384
+Alistipes dispar	2585119	0.007371
+GGB9708 SGB15233		0.007178
+Corynebacterium SGB6371		0.007163
+GGB9634 SGB15097		0.007132
+Clostridiaceae bacterium AF18 31LB	2292182	0.006996
+GGB1627 SGB2230		0.006952
+Stenotrophomonas acidaminiphila	128780	0.006927
+Aquitalea magnusonii	332411	0.006905
+GGB4682 SGB6472		0.00683
+Lawsonibacter asaccharolyticus	2108523	0.006701
+Eubacteriaceae bacterium	2049045	0.006654
+Arcobacter aquimarinus	1315211	0.006501
+GGB1680 SGB2312		0.006466
+Bacteroides clarus	626929	0.006316
+Aliarcobacter trophiarum	708186	0.006169
+Prevotella paludivivens	185294	0.00613
+Alistipes ihumii	1470347	0.006112
+GGB3304 SGB4367		0.006108
+GGB1630 SGB2238		0.006096
+GGB4569 SGB6310		0.006038
+GGB4699 SGB6503		0.006034
+Eubacterium sp AF16 48	2293104	0.00601
+Phocaeicola coprophilus	387090	0.005981
+GGB4768 SGB6601		0.00588
+Gemmiger SGB15299		0.005862
+GGB2734 SGB3677		0.005851
+GGB6610 SGB9344		0.005686
+Flavobacterium solisilvae	1852019	0.005601
+Flavobacterium indicum	312277	0.005476
+Streptococcus thermophilus	1308	0.005474
+GGB9342 SGB14306		0.005467
+GGB9699 SGB15216		0.005435
+GGB6006 SGB8630		0.005435
+GGB47687 SGB2286		0.005415
+Eubacterium ramulus	39490	0.005368
+Prevotella copri clade E	165179	0.005333
+Acinetobacter sp WCHA55	2004646	0.005305
+GGB4588 SGB6347		0.005224
+GGB4266 SGB5809		0.00522
+Prevotella herbatica	2801997	0.005188
+Evtepia gabavorous	2211183	0.005116
+Macromonas bipunctata	183670	0.004889
+Azonexus fungiphilus	146940	0.004881
+Lachnospira sp NSJ 43	2763051	0.004866
+Parasutterella SGB9260		0.004857
+Shewanella xiamenensis	332186	0.004622
+GGB3653 SGB4964		0.004618
+Clostridiaceae bacterium Marseille Q4143	2830657	0.004522
+GGB4651 SGB6438		0.004487
+Prevotella SGB1635		0.004446
+Enterobacter kobei	208224	0.004353
+Butyricimonas SGB15266		0.004306
+Bacteroides faecis	674529	0.004302
+Prevotella copri clade F	165179	0.004164
+Pseudomonas sp HAR UPW AIA 41	1985301	0.004154
+Arcobacter ellisii	913109	0.004017
+Klebsiella pneumoniae	573	0.004003
+Gemmiger SGB15295		0.003912
+Clostridium fessum	2126740	0.00387
+GGB3167 SGB4181		0.003855
+Stenotrophomonas maltophilia	40324	0.003806
+Bacteroides nordii	291645	0.003752
+Butyricimonas faecalis	2093856	0.003682
+Dechloromonas sp CZR5	2608630	0.003638
+Flavobacterium cheniae	295428	0.003638
+GGB1631 SGB2239		0.003629
+GGB3612 SGB4882		0.003628
+Acinetobacter junii	40215	0.003609
+Cutibacterium granulosum	33011	0.003555
+Sphaerotilus natans	34103	0.003531
+Staphylococcus epidermidis	1282	0.003492
+Corynebacterium kroppenstedtii	161879	0.003478
+Melaminivora alkalimesophila	1165852	0.003467
+GGB4694 SGB6493		0.003455
+GGB3637 SGB4930		0.003425
+Brevilactibacter flavus	2072026	0.00341
+Veillonella parvula	29466	0.003391
+Flavonifractor plautii	292800	0.003354
+Blautia SGB6487		0.003353
+Culturomica massiliensis	1841857	0.003303
+Comamonas thiooxydans	363952	0.003264
+Coprobacter fastidiosus	1099853	0.003201
+Clostridium sp C2 6 12	2698832	0.003187
+GGB9059 SGB13976		0.003153
+Prevotella SGB1615		0.003138
+Prevotella sp Marseille P4119	2079531	0.003126
+Alistipes sp An31A	1965631	0.003114
+GGB3109 SGB4643		0.003092
+Bacteroides neonati	1347393	0.003082
+GGB44594 SGB62042		0.00306
+Malikia granosa	263067	0.003055
+Clostridiales bacterium	1898207	0.002985
+Roseburia sp AM59 24XD	2293138	0.002896
+GGB24261 SGB36075		0.002851
+Coprococcus catus	116085	0.002838
+GGB3623 SGB4900		0.002776
+Selenomonas bovis	416586	0.002755
+Paludibacter jiangxiensis	681398	0.002745
+Bacteroidaceae bacterium	2212467	0.002733
+GGB4584 SGB6338		0.00273
+Aliarcobacter skirrowii	28200	0.002662
+GGB79697 SGB8653		0.002658
+GGB13727 SGB8655		0.002587
+Acinetobacter sp ANC 4204	1977884	0.002582
+Clostridium sp AF34 13	2293012	0.002566
+Bacteroidales bacterium	2030927	0.002547
+GGB9636 SGB15107		0.002531
+Diaphorobacter sp HDW4B	2714925	0.002436
+Pseudomonas pohangensis	364197	0.002406
+GGB6569 SGB9281		0.002402
+GGB13147 SGB19694		0.002402
+Formosa SGB1638		0.002394
+GGB2722 SGB3663		0.00239
+GGB4693 SGB6491		0.002388
+Adlercreutzia equolifaciens	446660	0.002384
+Roseburia sp AM16 25	2292065	0.00233
+Ottowia oryzae	2109914	0.002322
+Acinetobacter bouvetii	202951	0.002312
+Vescimonas coprocola	2714355	0.002273
+Fusobacterium mortiferum	850	0.002257
+GGB3363 SGB4447		0.002223
+GGB1420 SGB1957		0.002194
+GGB4713 SGB6526		0.002164
+Arcobacter cloacae	1054034	0.002138
+Blautia sp MSK 20 85	2709718	0.002099
+GGB3475 SGB4638		0.002069
+Aquabacterium SGB22426		0.002048
+Butyricicoccus sp AM29 23AC	2292295	0.002046
+Methylobacterium sp Leaf113	1736259	0.002044
+Eubacteriales unclassified SGB15145		0.001992
+Aliarcobacter faecis	1564138	0.001988
+Clostridium SGB4909		0.001978
+GGB4567 SGB6307		0.001955
+Lacrimispora amygdalina	253257	0.001951
+Sutterella SGB9298		0.001915
+Candidatus Catenibacterium tridentinum	2292991	0.001885
+Sutterella sp AM11 39	2292075	0.001885
+Acinetobacter brisouii	396323	0.001867
+Bacteriovorax stolpii	960	0.001844
+Clostridium sp AT4	1720194	0.00184
+Holdemanella biformis	1735	0.001793
+Dorea sp AF36 15AT	2292041	0.001781
+Cutibacterium modestum	2559073	0.001772
+GGB6127 SGB8773		0.001755
+Pseudomonas sp PDM16	2769292	0.001737
+Delftia acidovorans	80866	0.001717
+Malassezia restricta	76775	0.001713
+Phytobacter diazotrophicus	395631	0.00171
+GGB9634 SGB15095		0.001704
+GGB9616 SGB15051		0.001643
+GGB9074 SGB9349		0.001634
+Acinetobacter guillouiae	106649	0.001625
+Clostridium sp AM22 11AC	2293024	0.001579
+GGB4566 SGB6305		0.001572
+Romboutsia timonensis	1776391	0.001568
+Pseudoxanthomonas japonensis	69284	0.001565
+Thauera phenylacetica	164400	0.00156
+GGB4669 SGB6458		0.001512
+Dechloromonas agitata	73030	0.001456
+Arcobacter venerupis	1054033	0.001456
+GGB3614 SGB4886		0.001448
+Aeromonas bestiarum	105751	0.00144
+Coprococcus sp OM04 5BH	2293093	0.001435
+GGB6123 SGB8767		0.001424
+Comamonas terrigena	32013	0.001418
+Alistipes indistinctus	626932	0.001393
+Enterococcus aquimarinus	328396	0.001387
+Enterobacter sp RHBSTW 00175	2742639	0.001355
+Thauera terpenica	76113	0.001341
+GGB79734 SGB15291		0.001333
+Mycolicibacterium mucogenicum	56689	0.00131
+GGB4581 SGB6331		0.001298
+GGB4703 SGB6510		0.001297
+GGB4687 SGB6484		0.001275
+Hydrogenoanaerobacterium saccharovorans	474960	0.001267
+Oscillospiraceae bacterium	2485925	0.001265
+Veillonella atypica	39777	0.001252
+Butyrivibrio crossotus	45851	0.001237
+Desulforegula conservatrix	153026	0.001182
+Eubacterium sp AF22 9	2292233	0.001181
+GGB4597 SGB6359		0.001177
+Anaerobutyricum hallii	39488	0.001174
+GGB3478 SGB14857		0.001157
+GGB6606 SGB57592		0.001156
+Leuconostoc citreum	33964	0.001155
+Corynebacterium SGB6370		0.001079
+GGB1627 SGB2227		0.001074
+GGB1550 SGB2135		0.001062
+Rhizobium daejeonense	240521	0.001041
+GGB31460 SGB6499		0.001038
+Arcobacter defluvii	873191	0.00102
+GGB9640 SGB15115		0.000984
+Pseudomonas otitidis	319939	0.000959
+Catenibacterium SGB4425		0.000945
+Desulfovibrio sp 86	2666132	0.000929
+Prevotella oryzae	185293	0.000833
+Enterobacter mori	539813	0.000798
+Methylobacterium sp Leaf111	1736257	0.000791
+GGB4644 SGB6428		0.00079
+GGB33085 SGB1672		0.000789
+Vitreoscilla massiliensis	1689272	0.000767
+Clostridium sp OM07 10AC	2293047	0.000739
+Methylobacterium brachiatum	269660	0.000737
+Dakarella massiliensis	1506471	0.000733
+Ralstonia insidiosa	190721	0.000718
+Ruthenibacterium lactatiformans	1550024	0.000685
+Klebsiella michiganensis	1134687	0.000683
+Bacteroides sp AM10 21B	2292001	0.00068
+GGB9739 SGB15313		0.000667
+GGB25734 SGB37713		0.000658
+Veillonella dispar	39778	0.000656
+Flavobacterium aquaticum	1236486	0.000652
+Tessaracoccus defluvii	1285901	0.000648
+Formivibrio citricus	83765	0.000641
+Aeromonas lusitana	931529	0.000613
+GGB4569 SGB6312		0.000598
+Asinibacterium sp OR53	925409	0.000595
+Bifidobacterium bifidum	1681	0.000594
+Breznakibacter xylanolyticus	990	0.000591
+GGB1385 SGB1890		0.000586
+Acinetobacter cumulans	2136182	0.000569
+Rhizobium borbori	485907	0.000566
+Blautia luti	89014	0.00054
+Tessaracoccus flavescens	399497	0.000535
+Aeromonas bivalvium	440079	0.000514
+Sutterella seckii	1944635	0.000502
+Flavobacterium succinicans	29536	0.000484
+GGB1148 SGB1475		0.000468
+Haemophilus parainfluenzae	729	0.000465
+Ottowia sp GY511	2603274	0.000451
+GGB3267 SGB4316		0.000441
+Desulfovibrio SGB5077		0.000433
+Treponema succinifaciens	167	0.00043
+Klebsiella variicola	244366	0.000429
+Firmicutes bacterium AF16 15	2292885	0.000428
+GGB79973 SGB14341		0.000415
+Acidovorax sp HDW3	2714923	0.000412
+Acinetobacter sp WCHAc010034	1879049	0.000406
+Citrobacter braakii	57706	0.000397
+Sphingopyxis terrae	33052	0.000393
+GGB5980 SGB8599		0.000387
+GGB4750 SGB6579		0.000385
+GGB9642 SGB15119		0.000374
+Arcobacter vandammei	2782243	0.000373
+Simplicispira metamorpha	80881	0.000367
+GGB9634 SGB15101		0.000365
+Aeromonas jandaei	650	0.00034
+Comamonas odontotermitis	379895	0.000306
+GGB1146 SGB1472		0.000306
+Ideonella sp B508 1	137716	0.000291
+Kluyvera intermedia	61648	0.00029
+GGB6019 SGB8651		0.000286
+Azospira sp I13	1765050	0.000279
+GGB9559 SGB14969		0.000274
+Clostridiaceae bacterium Marseille Q4145	2830658	0.000272
+Tolumonas osonensis	675874	0.000272
+Lysobacter lycopersici	1324796	0.000259
+Mesosutterella multiformis	2259133	0.000247
+Flavobacterium sp LMO9	2654245	0.000243
+GGB26696 SGB38877		0.000239
+GGB9480 SGB14874		0.000237
+Aeromonas enteropelogenes	29489	0.000236
+Niveibacterium microcysteis	2811415	0.00023
+Bacteroides mediterraneensis	1841856	0.000225
+GGB6547 SGB9247		0.000219
+Lachnospiraceae bacterium Marseille Q4251	2830660	0.000199
+GGB33085 SGB1673		0.000199
+Acinetobacter sp AG1	348388	0.000187
+Acidovorax sp 1608163	2478662	0.000177
+Aeromonas SGB5123		0.000174
+GGB4642 SGB6422		0.000174
+Sanguibacter hominis	1312739	0.000163
+Streptococcus salivarius	1304	0.00016
+GGB12695 SGB19692		0.000149
+Prevotella sp P4 51	2024228	0.000145
+Aeromonas dhakensis	196024	0.000138
+Prevotella marseillensis	2479840	0.000137
+GGB4559 SGB6293		0.000136
+GGB79930 SGB6334		0.000128
+Acinetobacter soli	487316	0.000127
+Clostridium puniceum	29367	0.000119
+Aeromonas simiae	218936	0.000118
+Malaciobacter pacificus	1080223	0.000104
+Dysgonomonas sp HDW5A	2714926	9.8e-05
+Leuconostoc holzapfelii	434464	9.5e-05
+Aquaspirillum serpens	190	9e-05
+GGB9621 SGB15073		7.5e-05
+Flavobacterium celericrescens	2709780	7.1e-05
+GGB4699 SGB6502		7.1e-05
+GGB4700 SGB6506		6.7e-05
+GGB4554 SGB6285		6.1e-05
+Limnohabitans curvus	323423	3.4e-05
+Acinetobacter wuhouensis	1879050	3.2e-05
+Propionivibrio limicola	167645	2.4e-05
